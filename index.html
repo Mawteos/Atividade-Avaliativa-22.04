@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Loja das Tintas</h1>
+    </header>
+    
+    <select id="produtos">
+        <option value="">Selecione uma tinta</option>
+        <option value="branco">Tinta Branca</option>
+        <option value="preto">Tinta Preta</option>
+        <option value="azul">Tinta Azul</option>
+        <option value="vermelho">Tinta Vermelha</option>
+        <option value="amarelo">Tinta Amarela</option>
+        <option value="cinza">Tinta Cinza</option>
+        <option value="verde">Tinta Verde</option>
+        <option value="rosa">Tinta Rosa</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="verProduto()">Ver Produto</button>
+    <button onclick="limpar()">Limpar</button>
+
+    <br><br>
+
+    <p id="nome"></p>
+    <p id="descricao"></p>
+    <p id="preco"></p>
+    <img id="imagem" src="img/carregando.gif" alt="Imagem" width="800">
+
+    <script src="script.js"></script>
+</body>
+</html>
